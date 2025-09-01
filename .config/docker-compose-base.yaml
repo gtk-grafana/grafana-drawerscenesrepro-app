@@ -7,11 +7,11 @@ services:
       context: .
       args:
         grafana_image: ${GRAFANA_IMAGE:-grafana-enterprise}
-        grafana_version: ${GRAFANA_VERSION:-12.0.2}
+        grafana_version: ${GRAFANA_VERSION:-12.1.1}
         development: ${DEVELOPMENT:-false}
         anonymous_auth_enabled: ${ANONYMOUS_AUTH_ENABLED:-true}
     ports:
-      - 3003:3000/tcp
+      - 3000:3000/tcp
     volumes:
       - ../dist:/var/lib/grafana/plugins/grafana-drawerscenesrepro-app
       - ../provisioning:/etc/grafana/provisioning
